@@ -27,3 +27,4 @@ override.tf.json
 .DS_Store
 .idea/
 .vscode/
+CLAUDE.md
