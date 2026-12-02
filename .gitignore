@@ -1,0 +1,29 @@
+# Terraform state and local files: state can contain account IDs, ARNs and secrets
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+
+# Your real values (account IDs, profiles, bucket names) stay local
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Credentials and local env
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
